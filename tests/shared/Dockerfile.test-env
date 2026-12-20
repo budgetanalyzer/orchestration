@@ -3,7 +3,7 @@
 # This image contains all prerequisites needed by orchestration DinD test suites
 # (currently setup-flow and security-preflight).
 
-FROM ubuntu:22.04@sha256:0a9887931b0e38af2e3487ed39e29436b0535c4f3f52e57745baaf79d1898956
+FROM ubuntu:22.04@sha256:f8094bc50f643efc04935a4bc01e4050c7e117cfaefc6653c8215aa876f7762f
 
 ARG TARGETARCH
 ARG KUBECTL_VERSION=v1.35.9

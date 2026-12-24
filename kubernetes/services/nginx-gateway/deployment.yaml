@@ -25,7 +25,7 @@ spec:
           type: RuntimeDefault
       initContainers:
       - name: swagger-ui-assets
-        image: swaggerapi/swagger-ui:v5.11.10@sha256:6916431b874f0241db99924592f812571d55a29fac9efa9ad2b382f83186a454
+        image: swaggerapi/swagger-ui:v5.36.0@sha256:a6c9dae9b7bf7aa691ad8cf76574d0a9c3c8ce6e0d3946d6bb55acc36f24c4e5
         command:
         - sh
         - -c
